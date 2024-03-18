@@ -1,3 +1,3 @@
-- [Home](/astrodiegog/cholla_api/Home.md)
+- [Home](/astrodiegog/cholla_api/wiki/Home.md)
 
-- [File2](/astrodiegog/cholla_api/File2.md)
+- [File2](/astrodiegog/cholla_api/wiki/File2.md)
